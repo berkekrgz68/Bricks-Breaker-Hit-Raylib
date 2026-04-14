@@ -1,0 +1,18 @@
+# Level 1
+# Format: rows cols initial_balls
+9 9 40
+
+# Her satır bir tuğla satırını temsil eder
+# Sayılar tuğlanın can değerini gösterir
+# X veya - boş alanı temsil eder
+# Virgülle ayrılmış değerler
+# R-2: Satır kırıcı (2 can)
+# C-2: Sütun kırıcı (2 can)
+# P: Ekstra top, D: Distribütör, R: Satır bombası, C: Sütun bombası
+
+X,X,X,X,X,X,X,X,X
+X,X,X,X,10,10,10,3,3
+X,X,P,12,12,12,12,12,R-6
+X,P,3,3,3,3,3,3,3
+P,X,15,3,3,3,3,3,15
+X,X,20,20,20,20,20,20,20

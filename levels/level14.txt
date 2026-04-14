@@ -1,0 +1,11 @@
+# Level 14
+# Format: rows cols
+8 8 47
+37,40,43,X,X,X,X,X
+39,42,D-2,X,X,X,X,X
+41,44,47,50,49,X,X,X
+X,X,X,X,X,X,X,X
+X,X,X,X,46,44,42,40
+X,X,X,X,43,R-2,39,37
+X,X,X,X,40,38,C-2,X
+X,X,X,X,37,35,33,X 

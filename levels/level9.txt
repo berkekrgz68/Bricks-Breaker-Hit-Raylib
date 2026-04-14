@@ -1,0 +1,12 @@
+# Level 9
+# Format: rows cols
+7 9 49
+
+# Köşegen desen
+X,X,X,X,X,X,X,X,X
+65,X,P,65,65,65,P,X,65
+X,P,64,X,64,X,64,P,X
+X,X,X,X,P,X,X,X,X
+X,60,X,X,60,X,X,60,X
+X,58,X,58,58,58,X,58,X
+P,56,56,56,56,56,56,56,P

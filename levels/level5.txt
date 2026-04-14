@@ -1,0 +1,12 @@
+# Level 5
+# Format: rows cols initial_balls
+8 9 35
+
+# P: Ekstra top, D: Distribütör, R: Satır bombası, C: Sütun bombası
+X,X,X,X,X,X,X,X,X
+38,1,1,X,X,X,1,1,38
+38,38,1,1,P,1,1,38,38
+42,42,42,P,D,P,42,42,42
+X,38,38,1,1,1,38,38,X
+X,X,43,43,X,43,43,X,X
+X,X,X,35,P,35,X,X,X

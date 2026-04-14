@@ -1,0 +1,14 @@
+# Level 17
+# Format: rows cols
+8 8 60
+
+# Yüksek canlı boşluklu desen
+50,X,60,X,X,60,X,50
+55,X,65,X,X,65,X,55
+60,X,70,X,X,70,X,60
+55,X,65,X,X,65,X,55
+50,X,60,X,X,60,X,50 
+55,X,65,X,X,65,X,55
+50,55,60,X,X,60,55,50 
+X,60,65,X,X,65,60,X
+X,X,60,X,X,60,X,X 

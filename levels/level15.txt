@@ -1,0 +1,12 @@
+# Level 15
+# Format: rows cols initial_balls
+8 8 49
+
+X,38,41,44,X,X,X,X
+40,43,46,49,50,X,X,X
+42,45,48,50,49,47,X,X
+X,X,X,X,X,X,X,X
+X,X,X,X,46,44,42,40
+X,X,X,X,43,R-3,39,37
+X,X,X,X,40,38,C-3,X
+X,X,X,X,37,35,33,X 

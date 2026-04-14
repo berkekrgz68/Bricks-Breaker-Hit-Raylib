@@ -1,0 +1,4 @@
+C:\Users\egiti\source\repos\BricksBreakerHit\BricksBreakerHit\x64\Debug\BricksBr.9791FE55.Up2Date
+C:\Users\egiti\Desktop\Proje\BricksBreakerHit\BricksBreakerHit\x64\Debug\BricksBr.9791FE55.Up2Date
+C:\Users\egiti\Desktop\Proje\36_BricksBreakerHit_koddosyaları\BricksBreakerHit\x64\Debug\BricksBr.9791FE55.Up2Date
+C:\Users\berke\OneDrive\Masaüstü\Yeni klasör\bricks-breaker-hit-raylib-main\36_BricksBreakerHit\36_BricksBreakerHit_koddosyaları\BricksBreakerHit\x64\Debug\BricksBr.9791FE55.Up2Date

@@ -1,0 +1,13 @@
+# Level 10
+# Format: rows cols initial_balls
+8 9 59
+
+# Zorlu desen
+# P: Ekstra top, D: Distribütör, R: Satır bombası, C: Sütun bombası
+X,X,X,X,X,X,X,X,X
+P,X,50,50,50,50,X,X,50
+P,52,X,52,52,X,52,X,52
+P,X,X,X,X,X,X,X,X
+P,54,54,54,X,X,X,54,54
+P,56,56,56,56,X,56,56,56
+P,60,60,60,60,60,60,60,60

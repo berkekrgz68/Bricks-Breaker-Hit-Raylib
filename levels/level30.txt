@@ -1,0 +1,14 @@
+# Level 30
+# Format: rows cols initial_balls
+8 8 5
+
+# Yüksek zorlukta spiral desen
+# P: Ekstra top, D: Distribütör, R: Satır bombası, C: Sütun bombası
+20,20,20,20,20,20,20,20
+X,20,20,C-2,20,20,20,X
+X,20,R-2,15,15,20,20,X
+X,20,15,D,15,15,20,X
+X,20,15,P,15,15,20,X
+X,20,15,15,15,R-2,20,X
+X,20,20,20,20,20,20,X
+20,20,20,20,20,20,20,20 

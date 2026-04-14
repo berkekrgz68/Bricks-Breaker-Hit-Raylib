@@ -1,0 +1,13 @@
+# Level 13
+# Format: rows cols
+
+
+8 8 46
+36,39,42,X,X,X,X,X
+38,41,C-2,X,X,X,X,X
+40,43,46,49,50,X,X,X
+X,X,X,X,X,X,X,X
+X,X,X,X,48,46,44,42
+X,X,X,X,45,D-2,41,39
+X,X,X,X,42,40,R-2,X
+X,X,X,X,39,37,35,X 
